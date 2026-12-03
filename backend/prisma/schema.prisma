@@ -6,6 +6,7 @@ datasource db {
   provider = "postgresql"
 }
 
+
 model Order {
   id                Int      @id @default(autoincrement())
   amount            Int
